@@ -31,18 +31,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Type & my role | Tech | Links |
-|---|---|---|---|
-| **Ruwanara Royal Majestry**<br>Hotel & event reservation platform | Team project (UoM 3rd year)<br>Full-stack developer, Hall Reservations module | React, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL, JWT | [Live](https://ruwanara-royal-majestry-backend-sigma.vercel.app/) · [Code](https://github.com/Malze-26/RuwanaraRoyalMajestry) |
-| **Super POS**<br>Multi-branch offline-first retail POS | Team project (UoM 2nd year)<br>Offline sync and real-time branch monitoring | Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, Socket.io, IndexedDB | [Live](https://pos-system-pos-web-app.vercel.app) · [Code](https://github.com/Ryzera/Ryzera-POS) |
-| **SwiftDrop**<br>Microservices logistics platform | Team project<br>Booking and price quoting services | Java, Spring Boot, Next.js, TypeScript, PostgreSQL (PostGIS), RabbitMQ, Docker | [Live](https://swiftdrop-zentrix.duckdns.org) · [Code](https://github.com/RJSoori/SwiftDrop) |
-| **CareerFlow**<br>Resume analyzer & mock interview platform | Individual project<br>Full-stack developer | Next.js, Java, Spring Boot, Python, FastAPI, Google Gemini API, PostgreSQL, Docker | [Live](https://careerflow-pink.vercel.app) · [Code](https://github.com/SithumManusha/careerflow) |
-| **Pulse AI Blog Engine**<br>Content publishing platform | Individual project<br>Full-stack developer | PHP, MySQL, JavaScript, Tailwind CSS, Docker, GitHub Actions, Google Gemini API | [Live](https://pulse-ai-blog-engine-enh6hzeebedkgpag.eastasia-01.azurewebsites.net) · [Code](https://github.com/SithumManusha/pulse-ai-blog-engine) |
-
----
-
 ### 🔹 Skills
 
 #### 💻 Languages
