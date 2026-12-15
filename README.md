@@ -28,19 +28,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | What I built | Stack | Links |
-|---|---|---|---|
-| **Ruwanara Royal Majestry** (UoM team project) | Wedding and conference hall reservations module end to end: hall packages, live date availability, "Book a Hall Visit" flow, JWT-protected staff dashboard | React, Node.js, Express, Prisma, PostgreSQL | [Code](https://github.com/Malze-26/RuwanaraRoyalMajestry) · [Live](https://ruwanara-royal-majestry-backend-sigma.vercel.app/) |
-| **Super POS** (UoM team project, mentored by Ryzera Technologies) | Offline sync module: IndexedDB queue, conflict resolution, Socket.io live branch monitor | Next.js, NestJS, Prisma, PostgreSQL, Socket.io | [Code](https://github.com/Ryzera/Ryzera-POS) · [Live](https://pos-system-pos-web-app.vercel.app) |
-| **SwiftDrop** (team microservices project) | Booking and spatial quoting module: volumetric pricing with PostGIS, QR shipping labels, public tracking | Java 21, Spring Boot, Next.js, PostgreSQL/PostGIS, RabbitMQ | [Code](https://github.com/RJSoori/SwiftDrop) · [Live](https://swiftdrop-zentrix.duckdns.org) |
-| **CareerFlow** (solo) | Resume/ATS helper with a Spring Boot API and a FastAPI worker; 29 automated tests and GitHub Actions CI | Next.js, Spring Boot, FastAPI, PostgreSQL, Docker | [Code](https://github.com/SithumManusha/careerflow) · [Live](https://careerflow-pink.vercel.app) |
-| **Pulse AI Blog Engine** (solo) | Blog platform with Gemini-powered summaries, drafting and tagging | PHP, MySQL/SQLite, Tailwind CSS, Gemini API, Docker | [Code](https://github.com/SithumManusha/pulse-ai-blog-engine) · [Live](https://pulse-ai-blog-engine-enh6hzeebedkgpag.eastasia-01.azurewebsites.net) |
-| **Ledgerly** (solo) | Shared expense tracker: group settlements, budget insights, live updates via SSE, 68 Vitest tests | React, TypeScript, tRPC, Express, PostgreSQL (Drizzle) | [Code](https://github.com/SithumManusha/Ledgerly) · [Live](https://ledgerly-nine-rust.vercel.app) |
-
----
-
 ### 🔹 Skills
 
 #### 💻 Languages
