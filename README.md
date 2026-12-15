@@ -2,7 +2,7 @@
 ### 🎓 3rd-Year BSc (Hons) in IT & Management @ University of Moratuwa
 **Software Engineering Intern candidate | Full-Stack Developer**
 
-🟢 **Available for a 6-month full-time Software Engineering internship from 25 January 2027.**
+🟢 **Available for a 6-month full-time Software Engineering internship from late January 2027.**
 
 🌐 **Portfolio:** [sithummanusha.me](https://www.sithummanusha.me/) | 💼 **LinkedIn:** [Sithum Manusha](https://www.linkedin.com/in/sithum-manusha) | 📄 **CV:** [Download](https://www.sithummanusha.me/Sithum_Manusha_SE_CV.pdf)
 
