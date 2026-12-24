@@ -1,6 +1,6 @@
 # Hi there, I'm Sithum Manusha! 👋
 ### 🎓 3rd-Year BSc (Hons) in IT & Management @ University of Moratuwa
-**Software Engineering Intern candidate | Full-Stack Developer**
+**Software Engineering Intern | Full Stack Developer Intern**
 
 🟢 **Available for a 6-month full-time Software Engineering internship from late January 2027.**
 
@@ -22,9 +22,10 @@
 
 ### 💼 About Me
 *   🎓 **Education:** 3rd-year B.Sc. (Hons) in IT & Management at the University of Moratuwa (CGPA 3.23 / 4.0).
-*   🚀 **Goal:** A Software Engineering internship where I can build and ship real features with a team.
-*   🛠️ **What I build:** Full-stack web apps, REST APIs and backend services, offline-first apps, and automated tests with CI/CD.
-*   💬 **Ask me about:** Java and Spring Boot, React and Next.js, TypeScript, NestJS, RabbitMQ, and PostgreSQL.
+*   📚 **Also studying:** Bachelor of Laws (LL.B.) Honours at the Open University of Sri Lanka.
+*   🚀 **Goal:** A Software Engineering internship to apply what I have learned, learn from experienced engineers and contribute to reliable, useful software.
+*   🛠️ **What I do:** Design, build and test full-stack web applications through university team projects and individual work.
+*   💬 **Ask me about:** Java and Spring Boot, React and Next.js, TypeScript, Node.js and NestJS, Python FastAPI, and PostgreSQL.
 
 ---
 
@@ -47,7 +48,6 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/IndexedDB-5A5A5A?style=for-the-badge&logo=html5&logoColor=white" alt="IndexedDB" />
 </p>
 
 #### ⚙️ Backend
@@ -66,7 +66,6 @@
 #### 🗄️ Databases
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGIS" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
@@ -79,6 +78,7 @@
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
